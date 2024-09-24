@@ -84,7 +84,7 @@ Your Project Description goes here.
 <br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 ### Retrospective
-1. [Watch Deliverable 0 Retrospective]() | <a id="raw-url" href="">Download Deliverable 0 Retrospective</a>
+1. [Watch Deliverable 0 Retrospective](https://www.youtube.com/watch?v=FZbB3m5cA0Y) | <a id="raw-url" href="">Download Deliverable 0 Retrospective</a>
 
 
 ### Team Working Agreement
