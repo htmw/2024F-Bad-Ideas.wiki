@@ -4,8 +4,11 @@
 
 ## Project Description
 
-Your Project Description goes here.
+Weather Wear is a website that enables the simplification of outfit choices every day or for a particular journey using current weather conditions as the basis for such decisions. It targets busy individuals who either do not want to waste time or would not want to think too much about choosing an outfit to wear for a certain day or an entire trip. By using advanced machine learning and updated weather forecasts, it can suggest to its users what to wear on a particular day or throughout a journey.
 
+The difference is that, unlike the traditional weather apps and general fashion guides, Weather Wear will help users quickly and informatively decide on an outfit suitable for their location and current weather conditions. Be ready to go out, to go on a trip, or simply find one's way through an active schedule, Weather Wear will make sure that one surely gets well-dressed-and saves one from getting underdressed or overdressed for the weather.
+
+[View Project Description in PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Project%20Description/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Project%20Description/Project%20Description.docx">Download Project Description in Docx</a>
 ***
 
 ## Team Members
