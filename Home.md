@@ -116,8 +116,8 @@ The difference is that, unlike the traditional weather apps and general fashion 
 
 ### Presentations (Sprint Reviews)
 1. [Watch Deliverable 0 Presentation Video]() | <a id="raw-url" href="">Download Deliverable 0 Presentation Video</a>
-<br />1a. [View Deliverable 0 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%200/sprint%200.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%200/sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 ### Retrospective
 1. [Watch Deliverable 0 Retrospective](https://www.youtube.com/watch?v=FZbB3m5cA0Y) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Retrospective/Retrospective%20Sprint%200.mp4">Download Deliverable 0 Retrospective</a>
