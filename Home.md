@@ -134,8 +134,8 @@ The difference is that, unlike the traditional weather apps and general fashion 
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
+[Persona 1](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Personas/Persona%201.png)
 <br/>
-[Persona 2]()
+[Persona 2](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Personas/Persona%202.png)
 <br/> 
-[Persona 3]()
+[Persona 3](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Personas/Persona%203.png)
