@@ -22,7 +22,7 @@ The difference is that, unlike the traditional weather apps and general fashion 
   <tr>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Mohith.jpeg" width="250"><br />Mohith Durga Srinivas Tripuramallu(<a href="mailto:mt80941n@pace.edu">mt80941n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Tejaswini.jpeg" width="250"><br />Tejaswini Kandyala(<a href="mailto:tk45163n@pace.edu">tk45163n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Raji.jpeg" width="250"><br />Raji Name(<a href="mailto:raji email">raji email</a>)</td> 
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Raji.jpeg" width="250"><br />Raji Name(<a href="mailto:sg35630p@pace.edu">sg35630p@pace.edu</a>)</td> 
   </tr>
 </table>
 
