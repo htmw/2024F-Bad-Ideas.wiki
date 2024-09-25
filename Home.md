@@ -15,16 +15,17 @@ The difference is that, unlike the traditional weather apps and general fashion 
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Bharadwaj.jpeg" width="250"><br />Bharadwaj Reddy Asireddy(<a href="mailto:bharadwaj email">bharadwaj email</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Gracia.jpeg" width="250"><br />Gracia Betty Jebaraj Daniel(<a href="mailto:gracia-betty email">gracia-betty email</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Helloween.jpeg" width="250"><br />Helloween James(<a href="mailto:jameshelloween email">jameshelloween email</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td> 
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Mohith.jpeg" width="250"><br />Mohith Durga Srinivas Tripuramallu(<a href="mailto:mohith876 email">mohith876 email</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Tejaswini.jpeg" width="250"><br />Tejaswini Kandyala(<a href="mailto:tejaswinik85 email">tejaswinik85 email</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Raji.jpeg" width="250"><br />Raji Name(<a href="mailto:raji email">raji email</a>)</td> 
   </tr>
 </table>
+
 
 ### Languages and Tools
 
