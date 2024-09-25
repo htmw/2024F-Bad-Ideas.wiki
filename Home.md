@@ -27,55 +27,87 @@ The difference is that, unlike the traditional weather apps and general fashion 
 </table>
 
 
-### Languages and Tools
+<table style="width:100%; border-collapse: collapse;" border="0" cellpadding="10">
+  <tr>
+    <th colspan="2" style="text-align:left; font-size:20px;">Languages and Tools</th>
+  </tr>
+  <tr>
+    <th colspan="2" style="text-align:left; font-size:18px;">Frontend</th>
+  </tr>
+  <tr>
+    <td><strong>Next.js</strong></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" width="60" height="60"/></td>
+  </tr>
+  <tr>
+    <td><strong>Shadcn</strong></td>
+    <td><img src="https://seeklogo.com/images/S/shadcn-ui-logo-EF735EC0E5-seeklogo.com.png?v=638421451470000000" alt="Shadcn" width="60" height="60"/></td>
+  </tr>
+  <tr>
+    <td><strong>Tailwind CSS</strong></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original-wordmark.svg" alt="Tailwind" width="60" height="60"/></td>
+  </tr>
+  
+  <tr>
+    <th colspan="2" style="text-align:left; font-size:18px;">Backend</th>
+  </tr>
+  <tr>
+    <td><strong>Flask</strong></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" width="60" height="60"/></td>
+  </tr>
+  
+  <tr>
+    <th colspan="2" style="text-align:left; font-size:18px;">Database</th>
+  </tr>
+  <tr>
+    <td><strong>MongoDB</strong></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="60" height="60"/></td>
+  </tr>
 
-#### Frontend:
-- **Next.js**  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" width="60" height="60"/>
+  <tr>
+    <th colspan="2" style="text-align:left; font-size:18px;">Deployment</th>
+  </tr>
+  <tr>
+    <td><strong>Vercel</strong></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" alt="Vercel" width="60" height="60"/></td>
+  </tr>
+  <tr>
+    <td><strong>AWS</strong></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="60" height="60"/></td>
+  </tr>
+  
+  <tr>
+    <th colspan="2" style="text-align:left; font-size:18px;">Machine Learning</th>
+  </tr>
+  <tr>
+    <td><strong>Scikit-learn</strong></td>
+    <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_IsXMTUN_T52cx7rtRLKau0sMkhpQPfzlqA&s" alt="Scikit-learn" width="60" height="60"/></td>
+  </tr>
+  <tr>
+    <td><strong>PyTorch</strong></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="60" height="60"/></td>
+  </tr>
+  
+  <tr>
+    <th colspan="2" style="text-align:left; font-size:18px;">Tools</th>
+  </tr>
+  <tr>
+    <td><strong>Figma</strong></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" width="60" height="60"/></td>
+  </tr>
+  <tr>
+    <td><strong>VSCode</strong></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VSCode" width="60" height="60"/></td>
+  </tr>
+  <tr>
+    <td><strong>GitHub</strong></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="60" height="60"/></td>
+  </tr>
+  <tr>
+    <td><strong>Postman</strong></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman" width="60" height="60"/></td>
+  </tr>
+</table>
 
-- **Shadcn**  
-  <img src="https://seeklogo.com/images/S/shadcn-ui-logo-EF735EC0E5-seeklogo.com.png?v=638421451470000000" alt="Shadcn" width="60" height="60"/>
-
-- **Tailwind CSS**  
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original-wordmark.svg" alt="Tailwind" width="60" height="60" />
-          
-#### Backend:
-- **Flask**  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" width="60" height="60"/>
-
-#### Database:
-- **MongoDB**  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="60" height="60"/>
-
-#### Deployment:
-- **Vercel**  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" alt="Vercel" width="60" height="60"/>
-
-- **AWS**  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="60" height="60"/>
-
-#### Machine Learning:
-- **Scikit-learn**  
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_IsXMTUN_T52cx7rtRLKau0sMkhpQPfzlqA&s" alt="Scikit-learn" width="60" height="60"/>
-
-- **PyTorch**  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="60" height="60"/>
-
-#### Tools:
-- **Figma**  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" width="60" height="60"/>
-
-- **VSCode**  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VSCode" width="60" height="60"/>
-
-- **GitHub**  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="60" height="60"/>
-
-- **Postman**  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman" width="60" height="60"/>
-
- 
 ***
 
 
