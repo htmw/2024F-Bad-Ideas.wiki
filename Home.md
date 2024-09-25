@@ -16,11 +16,11 @@ The difference is that, unlike the traditional weather apps and general fashion 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Bharadwaj.jpeg" width="250"><br />Bharadwaj Reddy Asireddy(<a href="mailto:ba15229n@pace.edu">ba15229n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Gracia.jpeg" width="250"><br />Gracia Betty Jebaraj Daniel(<a href="mailto:gracia-betty email">gracia-betty email</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Gracia.jpeg" width="250"><br />Gracia Betty Jebaraj Daniel(<a href="mailto:gj87413n@pace.edu">gj87413n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Helloween.jpeg" width="250"><br />Helloween James(<a href="mailto:HJ76429N@pace.edu">HJ76429N@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Mohith.jpeg" width="250"><br />Mohith Durga Srinivas Tripuramallu(<a href="mailto:mohith876 email">mohith876 email</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Mohith.jpeg" width="250"><br />Mohith Durga Srinivas Tripuramallu(<a href="mailto:mt80941n@pace.edu">mt80941n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Tejaswini.jpeg" width="250"><br />Tejaswini Kandyala(<a href="mailto:tk45163n@pace.edu">tk45163n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Members%20Photos/Raji.jpeg" width="250"><br />Raji Name(<a href="mailto:raji email">raji email</a>)</td> 
   </tr>
