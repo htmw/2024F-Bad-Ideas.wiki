@@ -1,4 +1,5 @@
 # Bad Ideas - Pace University Capstone Project
+Mail: [mailto:badideas540@gmail.com badideas540@gmail.com]
 
 ***
 
@@ -142,7 +143,7 @@ The difference is that, unlike the traditional weather apps and general fashion 
 
 ### User Stories
 
-[View User Stories and Acceptance Criteria Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories and Acceptance Criteria as Excel Workbook</a>
+[View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/user%20stories%20.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/user%20stories.xlsx">Download User Stories and Acceptance Criteria as Excel Workbook</a>
 
 ### Application Test Cases
-[View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
+[View Test Cases Sprint 1 PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Test%20Cases%20Sprint%201%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Test%20Cases%20Sprint%201.xlsx">Download Test Cases Sprint 1 as Excel Workbook</a>
