@@ -99,14 +99,34 @@ The difference is that, unlike the traditional weather apps and general fashion 
 <br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%200/sprint%200.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%200/sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
+2. [Watch Deliverable 1 Presentation Video](https://youtu.be/xwUPdqLHQ3w) | <a id="raw-url" href="">Download Deliverable 1 Presentation Video</a>
+<br />2a. [View Deliverable 1 Presentation Slides as PDF]()
+<br />2b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />2c. [Watch Demo 1]() | <a id="raw-url" href="">Download Deliverable 1 Presentation Video</a>
+<br />2d. [Link to Sprint 1 Source Backend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/server) | [Link to Sprint 1 Source Frontend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/client) | [Link to Sprint 1 Source AI](https://github.com/htmw/2024F-Bad-Ideas/tree/main/AI)
+
 ### Retrospective
 1. [Watch Deliverable 0 Retrospective](https://www.youtube.com/watch?v=FZbB3m5cA0Y) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Retrospective/Retrospective%20Sprint%200.mp4">Download Deliverable 0 Retrospective</a>
 
+2. [Watch Deliverable 1 Retrospective](https://youtu.be/nB8pd211FYk) | <a id="raw-url" href="">Download Deliverable 1 Retrospective</a>
+
+### Sprint Planning
+#### Sprint 1
+1. [Watch Sprint 1 Planning Video](https://youtu.be/EAN14HlVOHY) | [Click here to download mp4 file]()
+
+### Sprint Burndown Charts and Completed Tasks
+
+1. [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/Burn%20Down%20chart%20sprint%201.jpeg)
 
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Agreement/TEAM%20AGREEMENT.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Team%20Agreement/TEAM%20AGREEMENT.docx">Download Team Working Agreement as Word Document</a>
 
+### Architecture Diagram
+
+[Conceptual Architecture Diagram](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/Architecture%20diagram.png)| [Sequence Diagram](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/sequence%20diagram.jpeg) | [Class Diagram](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/class%20diagram.png)
+
+***
 
 ***
 
@@ -119,3 +139,10 @@ The difference is that, unlike the traditional weather apps and general fashion 
 [Persona 2](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Personas/Persona%202.png)
 <br/> 
 [Persona 3](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Personas/Persona%203.png)
+
+### User Stories
+
+[View User Stories and Acceptance Criteria Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories and Acceptance Criteria as Excel Workbook</a>
+
+### Application Test Cases
+[View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
