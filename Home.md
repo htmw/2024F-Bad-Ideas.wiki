@@ -106,18 +106,31 @@ The difference is that, unlike the traditional weather apps and general fashion 
 <br />2c. [Watch Demo 1](https://youtu.be/QYIpUyaypPk) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Demo/Sprint%201%20MVP%20Demo.mp4">Download Demo 1</a>
 <br />2d. [Link to Sprint 1 Source Backend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/server) | [Link to Sprint 1 Source Frontend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/client) | [Link to Sprint 1 Source AI](https://github.com/htmw/2024F-Bad-Ideas/tree/main/AI)
 
+3. [Watch Deliverable 2 Presentation Video](https://youtu.be/xwUPdqLHQ3w) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/PPT/Sprint%201%20Presentation.mp4">Download Deliverable 2 Presentation Video</a>
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%201/sprint%201%20presentation.pdf)
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%201/sprint%201.pptx%20.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />2c. [Watch Demo 2](https://youtu.be/QYIpUyaypPk) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Demo/Sprint%201%20MVP%20Demo.mp4">Download Demo 1</a>
+<br />2d. [Link to Sprint 2 Source Backend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/server) | [Link to Sprint 2 Source Frontend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/client) | [Link to Sprint 2 Source AI](https://github.com/htmw/2024F-Bad-Ideas/tree/main/AI)
+
 ### Retrospective
 1. [Watch Deliverable 0 Retrospective](https://www.youtube.com/watch?v=FZbB3m5cA0Y) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Retrospective/Retrospective%20Sprint%200.mp4">Download Deliverable 0 Retrospective</a>
 
 2. [Watch Deliverable 1 Retrospective](https://youtu.be/nB8pd211FYk) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Retrospective/Sprint%201%20Retrospective.mp4">Download Deliverable 1 Retrospective</a>
 
+3. [Watch Deliverable 2 Retrospective](https://youtu.be/nB8pd211FYk) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Retrospective/Sprint%201%20Retrospective.mp4">Download Deliverable 2 Retrospective</a>
+
 ### Sprint Planning
 #### Sprint 1
 1. [Watch Sprint 1 Planning Video](https://youtu.be/EAN14HlVOHY) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Planning/sprint%201%20planning.mp4)
 
+2. [Watch Sprint 2 Planning Video](https://youtu.be/EAN14HlVOHY) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Planning/sprint%201%20planning.mp4)
+
+
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/Burn%20Down%20chart%20sprint%201.jpeg)
+
+2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/Burn%20Down%20chart%20sprint%201.jpeg)
 
 ### Team Working Agreement
 
@@ -147,3 +160,5 @@ The difference is that, unlike the traditional weather apps and general fashion 
 
 ### Application Test Cases
 [View Test Cases Sprint 1 PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Test%20Cases%20Sprint%201%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Test%20Cases%20Sprint%201.xlsx">Download Test Cases Sprint 1 as Excel Workbook</a>
+
+[View Test Cases Sprint 2 PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Test%20Cases%20Sprint%201%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Test%20Cases%20Sprint%201.xlsx">Download Test Cases Sprint 2 as Excel Workbook</a>
