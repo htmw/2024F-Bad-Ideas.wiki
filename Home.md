@@ -130,7 +130,7 @@ The difference is that, unlike the traditional weather apps and general fashion 
 
 1. [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/Burn%20Down%20chart%20sprint%201.jpeg)
 
-2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/Burn%20Down%20chart%20sprint%201.jpeg)
+2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/burndownchart%202.png)
 
 ### Team Working Agreement
 
@@ -161,4 +161,4 @@ The difference is that, unlike the traditional weather apps and general fashion 
 ### Application Test Cases
 [View Test Cases Sprint 1 PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Test%20Cases%20Sprint%201%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Test%20Cases%20Sprint%201.xlsx">Download Test Cases Sprint 1 as Excel Workbook</a>
 
-[View Test Cases Sprint 2 PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Test%20Cases%20Sprint%201%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Test%20Cases%20Sprint%201.xlsx">Download Test Cases Sprint 2 as Excel Workbook</a>
+[View Test Cases Sprint 2 PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Test%20Cases%202%20.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Test%20Cases%202.xlsx">Download Test Cases Sprint 2 as Excel Workbook</a>
