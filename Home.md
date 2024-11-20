@@ -109,7 +109,7 @@ The difference is that, unlike the traditional weather apps and general fashion 
 3. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=knn3cV1JXs4) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/PPT/sprint%202.mp4">Download Deliverable 2 Presentation Video</a>
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%201/sprint%201%20presentation.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%201/sprint%201.pptx%20.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-<br />2c. [Watch Demo 2](https://youtu.be/QYIpUyaypPk) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Demo/Sprint%201%20MVP%20Demo.mp4">Download Demo 1</a>
+<br />2c. [Watch Demo 2](https://www.youtube.com/watch?v=F0i9Ae2zWvA&feature=youtu.be) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Demo/Sprint%202%20demo.mp4">Download Demo 2</a>
 <br />2d. [Link to Sprint 2 Source Backend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/server) | [Link to Sprint 2 Source Frontend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/client) | [Link to Sprint 2 Source AI](https://github.com/htmw/2024F-Bad-Ideas/tree/main/AI)
 
 ### Retrospective
