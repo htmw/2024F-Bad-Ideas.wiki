@@ -149,7 +149,6 @@ The difference is that, unlike the traditional weather apps and general fashion 
 4. [Watch Deliverable 3 Retrospective](https://youtu.be/RalYS2pxWjI) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Retrospective/retrospective%20sprint%202.mp4">Download Deliverable 3 Retrospective</a>
 
 ### Sprint Planning
-#### Sprint 1
 1. [Watch Sprint 1 Planning Video](https://youtu.be/EAN14HlVOHY) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Planning/sprint%201%20planning.mp4)
 
 2. [Watch Sprint 2 Planning Video](https://www.youtube.com/watch?v=zJyTkalutjs) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Planning/sprint%20planning%202.mp4)
