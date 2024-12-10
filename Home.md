@@ -97,7 +97,7 @@ The difference is that, unlike the traditional weather apps and general fashion 
 
 ## Final MVP Demo
 - [Watch MVP Demo Video](https://youtu.be/FCQva0UZOh0)
-- [Download MVP Demo Video](https://github.com/htmw/2024F-pace-super-giants/blob/main/mvp_demo.mp4)
+- [Download MVP Demo Video](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Demo/Team%20Bad%20Ideas%20-%20Sprint%203%20Project%20Demo.mp4)
 
 ## Application Manuals
 
@@ -132,10 +132,10 @@ The difference is that, unlike the traditional weather apps and general fashion 
 <br />2c. [Watch Demo 2](https://www.youtube.com/watch?v=F0i9Ae2zWvA&feature=youtu.be) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Demo/Sprint%202%20demo.mp4">Download Demo 2</a>
 <br />2d. [Link to Sprint 2 Source Backend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/server) | [Link to Sprint 2 Source Frontend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/client) | [Link to Sprint 2 Source AI](https://github.com/htmw/2024F-Bad-Ideas/tree/main/AI)
 
-4. [Watch Deliverable 3 Presentation Video](https://youtu.be/yXbtM0u7rfQ) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/PPT/sprint%202.mp4">Download Deliverable 3 Presentation Video</a>
+4. [Watch Deliverable 3 Presentation Video](https://youtu.be/yXbtM0u7rfQ) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/PPT/Team%20Bad%20Ideas%20Sprint%203%20Presentation.mp4">Download Deliverable 3 Presentation Video</a>
 <br />2a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%202/sprint%202.pptx%20.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%202/sprint%202.pptx%20.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-<br />2c. [Watch Demo 3](https://youtu.be/FCQva0UZOh0) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Demo/Sprint%202%20demo.mp4">Download Demo 3</a>
+<br />2c. [Watch Demo 3](https://youtu.be/FCQva0UZOh0) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Demo/Team%20Bad%20Ideas%20-%20Sprint%203%20Project%20Demo.mp4">Download Demo 3</a>
 <br />2d. [Link to Sprint 3 Source Backend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/server) | [Link to Sprint 3 Source Frontend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/client) | [Link to Sprint 3 Source AI](https://github.com/htmw/2024F-Bad-Ideas/tree/main/AI)
 
 
@@ -146,14 +146,14 @@ The difference is that, unlike the traditional weather apps and general fashion 
 
 3. [Watch Deliverable 2 Retrospective](https://www.youtube.com/watch?v=HniGaIToNZw) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Retrospective/retrospective%20sprint%202.mp4">Download Deliverable 2 Retrospective</a>
 
-4. [Watch Deliverable 3 Retrospective](https://youtu.be/RalYS2pxWjI) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Retrospective/retrospective%20sprint%202.mp4">Download Deliverable 3 Retrospective</a>
+4. [Watch Deliverable 3 Retrospective](https://youtu.be/RalYS2pxWjI) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Retrospective/Team%20Bad%20Ideas%20-%20Sprint%203%20Retrospective.mp4">Download Deliverable 3 Retrospective</a>
 
 ### Sprint Planning
 1. [Watch Sprint 1 Planning Video](https://youtu.be/EAN14HlVOHY) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Planning/sprint%201%20planning.mp4)
 
 2. [Watch Sprint 2 Planning Video](https://www.youtube.com/watch?v=zJyTkalutjs) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Planning/sprint%20planning%202.mp4)
 
-3. [Watch Sprint 3 Planning Video](https://youtu.be/8ZU3CUlZfOE) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Planning/sprint%20planning%202.mp4)
+3. [Watch Sprint 3 Planning Video](https://youtu.be/8ZU3CUlZfOE) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Planning/Team%20Bad%20Ideas%20-%20Sprint%203%20Planning%201.mp4)
 
 
 ### Sprint Burndown Charts and Completed Tasks
