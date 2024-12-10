@@ -93,6 +93,26 @@ The difference is that, unlike the traditional weather apps and general fashion 
 
 
 ## CS691 - Fall 2024 Deliverables
+# Final Artifacts
+
+## Final MVP Demo
+- [Watch MVP Demo Video](https://youtu.be/FCQva0UZOh0)
+- [Download MVP Demo Video](https://github.com/htmw/2024F-pace-super-giants/blob/main/mvp_demo.mp4)
+
+## Application Manuals
+
+### User Manual
+- [View User Manual as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/user_manual.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/user_manual.docx)
+
+### Deployment Manual
+- [View Deployment Manual as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/deployment_manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/deployment_manual.docx)
+
+### API Documentation
+- [View API Documentation as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/api_doc.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/api_doc.docx)
+
+### Technical Paper
+- [View Technical Paper as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/technical_paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/technical_paper.docx)
+
 
 
 ### Presentations (Sprint Reviews)
@@ -112,6 +132,13 @@ The difference is that, unlike the traditional weather apps and general fashion 
 <br />2c. [Watch Demo 2](https://www.youtube.com/watch?v=F0i9Ae2zWvA&feature=youtu.be) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Demo/Sprint%202%20demo.mp4">Download Demo 2</a>
 <br />2d. [Link to Sprint 2 Source Backend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/server) | [Link to Sprint 2 Source Frontend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/client) | [Link to Sprint 2 Source AI](https://github.com/htmw/2024F-Bad-Ideas/tree/main/AI)
 
+4. [Watch Deliverable 3 Presentation Video](https://youtu.be/yXbtM0u7rfQ) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/PPT/sprint%202.mp4">Download Deliverable 3 Presentation Video</a>
+<br />2a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%202/sprint%202.pptx%20.pdf)
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%202/sprint%202.pptx%20.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br />2c. [Watch Demo 3](https://youtu.be/FCQva0UZOh0) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Demo/Sprint%202%20demo.mp4">Download Demo 3</a>
+<br />2d. [Link to Sprint 3 Source Backend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/server) | [Link to Sprint 3 Source Frontend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/client) | [Link to Sprint 3 Source AI](https://github.com/htmw/2024F-Bad-Ideas/tree/main/AI)
+
+
 ### Retrospective
 1. [Watch Deliverable 0 Retrospective](https://www.youtube.com/watch?v=FZbB3m5cA0Y) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Retrospective/Retrospective%20Sprint%200.mp4">Download Deliverable 0 Retrospective</a>
 
@@ -119,11 +146,15 @@ The difference is that, unlike the traditional weather apps and general fashion 
 
 3. [Watch Deliverable 2 Retrospective](https://www.youtube.com/watch?v=HniGaIToNZw) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Retrospective/retrospective%20sprint%202.mp4">Download Deliverable 2 Retrospective</a>
 
+4. [Watch Deliverable 3 Retrospective](https://youtu.be/RalYS2pxWjI) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Retrospective/retrospective%20sprint%202.mp4">Download Deliverable 3 Retrospective</a>
+
 ### Sprint Planning
 #### Sprint 1
 1. [Watch Sprint 1 Planning Video](https://youtu.be/EAN14HlVOHY) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Planning/sprint%201%20planning.mp4)
 
 2. [Watch Sprint 2 Planning Video](https://www.youtube.com/watch?v=zJyTkalutjs) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Planning/sprint%20planning%202.mp4)
+
+3. [Watch Sprint 3 Planning Video](https://youtu.be/8ZU3CUlZfOE) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Planning/sprint%20planning%202.mp4)
 
 
 ### Sprint Burndown Charts and Completed Tasks
@@ -131,6 +162,8 @@ The difference is that, unlike the traditional weather apps and general fashion 
 1. [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/Burn%20Down%20chart%20sprint%201.jpeg)
 
 2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/burndownchart%202.png)
+
+3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/sprint%203%20burndown%20chart%20weatherwear.pngg)
 
 ### Team Working Agreement
 
@@ -162,3 +195,5 @@ The difference is that, unlike the traditional weather apps and general fashion 
 [View Test Cases Sprint 1 PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Test%20Cases%20Sprint%201%20-%20Sheet1.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Test%20Cases%20Sprint%201.xlsx">Download Test Cases Sprint 1 as Excel Workbook</a>
 
 [View Test Cases Sprint 2 PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Test%20Cases%202%20.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Test%20Cases%202.xlsx">Download Test Cases Sprint 2 as Excel Workbook</a>
+
+[View Test Cases Sprint 3 PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Testcases%20weather%20wear.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Testcases%20weather%20wear.xlsx">Download Test Cases Sprint 3 as Excel Workbook</a>
