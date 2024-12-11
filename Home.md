@@ -111,7 +111,7 @@ The difference is that, unlike the traditional weather apps and general fashion 
 - [View API Documentation as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/WeatherWear_API_Documentation.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/WeatherWear_API_Documentation.docx)
 
 ### Technical Paper
-- [View Technical Paper as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/technical_paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/technical_paper.docx)
+- [View Technical Paper as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Weather%20wear%20IEEE.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Weather%20wear%20IEEE%20(3).docx)
 
 
 
