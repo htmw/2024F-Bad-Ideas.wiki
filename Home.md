@@ -102,7 +102,7 @@ The difference is that, unlike the traditional weather apps and general fashion 
 ## Application Manuals
 
 ### User Manual
-- [View User Manual as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/user_manual.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/user_manual.docx)
+- [View User Manual as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/WeatherWear_User_Manual.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/WeatherWear_User_Manual.docx)
 
 ### Deployment Manual
 - [View Deployment Manual as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/WeatherWear_Deployment_Manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/WeatherWear_Deployment_Manual%20(1).docx)
