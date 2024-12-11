@@ -127,16 +127,16 @@ The difference is that, unlike the traditional weather apps and general fashion 
 <br />2d. [Link to Sprint 1 Source Backend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/server) | [Link to Sprint 1 Source Frontend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/client) | [Link to Sprint 1 Source AI](https://github.com/htmw/2024F-Bad-Ideas/tree/main/AI)
 
 3. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=knn3cV1JXs4) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/PPT/sprint%202.mp4">Download Deliverable 2 Presentation Video</a>
-<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%202/sprint%202.pptx%20.pdf)
-<br />2b. <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%202/sprint%202.pptx%20.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br />2c. [Watch Demo 2](https://www.youtube.com/watch?v=F0i9Ae2zWvA&feature=youtu.be) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Demo/Sprint%202%20demo.mp4">Download Demo 2</a>
-<br />2d. [Link to Sprint 2 Source Backend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/server) | [Link to Sprint 2 Source Frontend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/client) | [Link to Sprint 2 Source AI](https://github.com/htmw/2024F-Bad-Ideas/tree/main/AI)
+<br />3a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%202/sprint%202.pptx%20.pdf)
+<br />3b. <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%202/sprint%202.pptx%20.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />3c. [Watch Demo 2](https://www.youtube.com/watch?v=F0i9Ae2zWvA&feature=youtu.be) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Demo/Sprint%202%20demo.mp4">Download Demo 2</a>
+<br />3d. [Link to Sprint 2 Source Backend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/server) | [Link to Sprint 2 Source Frontend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/client) | [Link to Sprint 2 Source AI](https://github.com/htmw/2024F-Bad-Ideas/tree/main/AI)
 
 4. [Watch Deliverable 3 Presentation Video](https://youtu.be/yXbtM0u7rfQ) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/PPT/Team%20Bad%20Ideas%20Sprint%203%20Presentation.mp4">Download Deliverable 3 Presentation Video</a>
-<br />2a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%203/sprint%203.pdf)
-<br />2b. <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%203/sprint%203%20.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-<br />2c. [Watch Demo 3](https://youtu.be/FCQva0UZOh0) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Demo/Team%20Bad%20Ideas%20-%20Sprint%203%20Project%20Demo.mp4">Download Demo 3</a>
-<br />2d. [Link to Sprint 3 Source Backend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/server) | [Link to Sprint 3 Source Frontend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/client) | [Link to Sprint 3 Source AI](https://github.com/htmw/2024F-Bad-Ideas/tree/main/AI)
+<br />4a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%203/sprint%203.pdf)
+<br />4b. <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/PPT/Sprint%203/sprint%203%20.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br />4c. [Watch Demo 3](https://youtu.be/FCQva0UZOh0) | <a id="raw-url" href="https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Videos/Demo/Team%20Bad%20Ideas%20-%20Sprint%203%20Project%20Demo.mp4">Download Demo 3</a>
+<br />4d. [Link to Sprint 3 Source Backend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/server) | [Link to Sprint 3 Source Frontend](https://github.com/htmw/2024F-Bad-Ideas/tree/main/client) | [Link to Sprint 3 Source AI](https://github.com/htmw/2024F-Bad-Ideas/tree/main/AI)
 
 
 ### Retrospective
