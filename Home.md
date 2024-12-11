@@ -162,7 +162,7 @@ The difference is that, unlike the traditional weather apps and general fashion 
 
 2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/burndownchart%202.png)
 
-3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/sprint%203%20burndown%20chart%20weatherwear.pngg)
+3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/sprint%203%20burndown%20chart%20weatherwear.png)
 
 ### Team Working Agreement
 
