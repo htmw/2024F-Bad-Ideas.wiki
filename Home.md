@@ -105,10 +105,10 @@ The difference is that, unlike the traditional weather apps and general fashion 
 - [View User Manual as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/user_manual.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/user_manual.docx)
 
 ### Deployment Manual
-- [View Deployment Manual as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/deployment_manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/deployment_manual.docx)
+- [View Deployment Manual as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/WeatherWear_Deployment_Manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/WeatherWear_Deployment_Manual%20(1).docx)
 
 ### API Documentation
-- [View API Documentation as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/api_doc.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/api_doc.docx)
+- [View API Documentation as PDF](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/WeatherWear_API_Documentation.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/WeatherWear_API_Documentation.docx)
 
 ### Technical Paper
 - [View Technical Paper as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/technical_paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/technical_paper.docx)
